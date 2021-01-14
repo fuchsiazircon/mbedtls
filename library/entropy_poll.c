@@ -51,7 +51,7 @@
 
 #if !defined(unix) && !defined(__unix__) && !defined(__unix) && \
     !defined(__APPLE__) && !defined(_WIN32) && !defined(__QNXNTO__) && \
-    !defined(__HAIKU__)
+    !defined(__HAIKU__) && !defined(__Fuchsia__)
 #error "Platform entropy sources only work on Unix and Windows, see MBEDTLS_NO_PLATFORM_ENTROPY in config.h"
 #endif
 
@@ -116,6 +116,18 @@ static int getrandom_wrapper( void *buf, size_t buflen, unsigned int flags )
 
 #include <stdio.h>
 
+#if defined(__Fuchsia__)
+#include <zircon/syscalls.h>
+
+int mbedtls_platform_entropy_poll( void *data,
+                           unsigned char *output, size_t len, size_t *olen )
+{
+    zx_cprng_draw(output, len);
+    *olen = len;
+    return( 0 );
+}
+#else
+
 int mbedtls_platform_entropy_poll( void *data,
                            unsigned char *output, size_t len, size_t *olen )
 {
@@ -156,6 +168,7 @@ int mbedtls_platform_entropy_poll( void *data,
 
     return( 0 );
 }
+#endif /* __Fuchsia__ */
 #endif /* _WIN32 && !EFIX64 && !EFI32 */
 #endif /* !MBEDTLS_NO_PLATFORM_ENTROPY */
 
