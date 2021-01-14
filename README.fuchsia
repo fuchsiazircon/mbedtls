@@ -1,0 +1,37 @@
+# mbed TLS
+
+## WARNING
+
+The default TLS library to use in any Fuchsia project is boringssl. If you want
+to use this library, please contact [mailto](security-dev@fuchsia.dev) for
+approval.
+
+## URL
+
+https://github.com/ARMmbed/mbedtls/releases/tag/mbedtls-2.16.6
+
+## Version
+
+2.16.6
+
+To update to the latest upstream version please file an
+[bug](https://bugs.fuchsia.dev/p/fuchsia/issues/entry) to Infra or contact
+[mailto](security-dev@fuchsia.dev). Make sure to also notify the OWNERS of this
+directory.
+
+## License
+
+Apache 2.0
+
+## License File
+
+[LICENSE](./LICENSE)
+
+## Description
+
+Please see [README.md](./README.md)
+
+## Testing
+
+Follow the testing instructions in [README.md](./README.md) to test all library
+components.
