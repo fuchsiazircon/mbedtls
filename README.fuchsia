@@ -1,0 +1,32 @@
+# mbed TLS
+
+## WARNING
+The default TLS library to use in any Fuchsia project is boringssl. If you want to use this library, please get TQ Security approval first.
+
+## URL
+
+https://github.com/ARMmbed/mbedtls/releases/tag/mbedtls-2.16.6
+
+## Version
+
+2.16.6
+
+To update to the latest upstream version please file an Infra ticket (go/intk). Make sure to also notify the OWNERS of this directory.
+
+## License
+
+Apache 2.0
+
+## License File
+
+[LICENSE](./LICENSE)
+
+## Description
+
+mbed TLS (formerly known as PolarSSL) makes it trivially easy for
+developers to include cryptographic and SSL/TLS capabilities in their
+(embedded) products, facilitating this functionality with a minimal
+coding footprint.
+
+## Testing
+Follow the testing instructions in [README.md](./README.md) to test all library components you intend to use.
