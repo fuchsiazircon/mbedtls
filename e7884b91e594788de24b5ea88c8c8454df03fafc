@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b991578d_935beff9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-14T22:15:58Z",
+      "side": 1,
+      "message": "Darren, please review if the README contains all the necessary info. Thanks!",
+      "revId": "e7884b91e594788de24b5ea88c8c8454df03fafc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
