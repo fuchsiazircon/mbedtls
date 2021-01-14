@@ -40,7 +40,7 @@
 
 #if !defined(unix) && !defined(__unix__) && !defined(__unix) && \
     !defined(__APPLE__) && !defined(_WIN32) && !defined(__QNXNTO__) && \
-    !defined(__HAIKU__)
+    !defined(__HAIKU__) && !defined(__Fuchsia__)
 #error "This module only works on Unix and Windows, see MBEDTLS_TIMING_C in config.h"
 #endif
 
@@ -63,8 +63,11 @@ struct _hr_time
 #include <unistd.h>
 #include <sys/types.h>
 #include <sys/time.h>
-#include <signal.h>
 #include <time.h>
+
+#if !defined(__Fuchsia__)
+#include <signal.h>
+#endif
 
 struct _hr_time
 {
@@ -313,17 +316,17 @@ unsigned long mbedtls_timing_get_timer( struct mbedtls_timing_hr_time *val, int 
     }
 }
 
-static void sighandler( int signum )
-{
-    mbedtls_timing_alarmed = 1;
-    signal( signum, sighandler );
-}
+// static void sighandler( int signum )
+// {
+//     mbedtls_timing_alarmed = 1;
+//     signal( signum, sighandler );
+// }
 
 void mbedtls_set_alarm( int seconds )
 {
     mbedtls_timing_alarmed = 0;
-    signal( SIGALRM, sighandler );
-    alarm( seconds );
+    //signal( SIGALRM, sighandler );
+    //alarm( seconds );
     if( seconds == 0 )
     {
         /* alarm(0) cancelled any previous pending alarm, but the
