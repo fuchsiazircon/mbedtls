@@ -40,7 +40,7 @@
 
 #if !defined(unix) && !defined(__unix__) && !defined(__unix) && \
     !defined(__APPLE__) && !defined(_WIN32) && !defined(__QNXNTO__) && \
-    !defined(__HAIKU__)
+    !defined(__HAIKU__) && !defined(__Fuchsia__)
 #error "This module only works on Unix and Windows, see MBEDTLS_TIMING_C in config.h"
 #endif
 
@@ -63,8 +63,13 @@ struct _hr_time
 #include <unistd.h>
 #include <sys/types.h>
 #include <sys/time.h>
-#include <signal.h>
 #include <time.h>
+
+#if defined (__Fuchsia__)
+#include <threads.h>
+#else /* __Fuchsia__ */
+#include <signal.h>
+#endif /* __Fuchsia */
 
 struct _hr_time
 {
@@ -239,7 +244,7 @@ unsigned long mbedtls_timing_hardclock( void )
 }
 #endif /* !HAVE_HARDCLOCK */
 
-volatile int mbedtls_timing_alarmed = 0;
+atomic_int mbedtls_timing_alarmed = 0;
 
 #if defined(_WIN32) && !defined(EFIX64) && !defined(EFI32)
 
@@ -313,6 +318,37 @@ unsigned long mbedtls_timing_get_timer( struct mbedtls_timing_hr_time *val, int 
     }
 }
 
+#if defined(__Fuchsia__)
+
+/* It's OK to use a global because alarm() is supposed to be global anyway */
+static struct timespec alarmSeconds;
+
+static int TimerProc( void *arg )
+{
+    thrd_sleep( &alarmSeconds, NULL );
+    mbedtls_timing_alarmed = 1;
+    /* thrd_exit will be called implicitly on return.
+     * That ensures execution of thread funcition's epilogue */
+    thrd_exit( 0 );
+}
+
+void mbedtls_set_alarm( int seconds )
+{
+    thrd_t thread;
+    if( seconds == 0 )
+    {
+        /* No need to create a thread for this simple case. */
+        mbedtls_timing_alarmed = 1;
+        return;
+    }
+
+    mbedtls_timing_alarmed = 0;
+    alarmSeconds.tv_sec = seconds;
+    thrd_create( &thread, TimerProc, NULL );
+}
+
+#else /* __Fuchsia__ */
+
 static void sighandler( int signum )
 {
     mbedtls_timing_alarmed = 1;
@@ -332,6 +368,7 @@ void mbedtls_set_alarm( int seconds )
     }
 }
 
+#endif /* __Fuchsia__ */
 #endif /* _WIN32 && !EFIX64 && !EFI32 */
 
 /*

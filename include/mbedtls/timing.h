@@ -30,6 +30,7 @@
 #include MBEDTLS_CONFIG_FILE
 #endif
 
+#include <stdatomic.h>
 #include <stdint.h>
 
 #ifdef __cplusplus
@@ -62,7 +63,7 @@ typedef struct mbedtls_timing_delay_context
 #include "timing_alt.h"
 #endif /* MBEDTLS_TIMING_ALT */
 
-extern volatile int mbedtls_timing_alarmed;
+extern atomic_int mbedtls_timing_alarmed;
 
 /**
  * \brief          Return the CPU cycle counter value

@@ -34,7 +34,7 @@
 
 #if !defined(unix) && !defined(__unix__) && !defined(__unix) && \
     !defined(__APPLE__) && !defined(_WIN32) && !defined(__QNXNTO__) && \
-    !defined(__HAIKU__)
+    !defined(__HAIKU__) && !defined(__Fuchsia__)
 #error "This module only works on Unix and Windows, see MBEDTLS_NET_C in config.h"
 #endif
 
@@ -83,13 +83,16 @@ static int wsa_init_done = 0;
 #include <sys/types.h>
 #include <sys/socket.h>
 #include <netinet/in.h>
-#include <arpa/inet.h>
 #include <sys/time.h>
 #include <unistd.h>
-#include <signal.h>
 #include <fcntl.h>
 #include <netdb.h>
 #include <errno.h>
+
+#if !defined(__Fuchsia__)
+#include <arpa/inet.h>
+#include <signal.h>
+#endif
 
 #define IS_EINTR( ret ) ( ( ret ) == EINTR )
 
@@ -126,7 +129,7 @@ static int net_prepare( void )
         wsa_init_done = 1;
     }
 #else
-#if !defined(EFIX64) && !defined(EFI32)
+#if !defined(EFIX64) && !defined(EFI32) && !defined(__Fuchsia__)
     signal( SIGPIPE, SIG_IGN );
 #endif
 #endif
