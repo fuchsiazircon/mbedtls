@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd2bdfaf_0e8b920a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T21:12:39Z",
+      "side": 1,
+      "message": "LGTM w/ some nits on the rendering.",
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "442fee0f_240c8168",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T21:12:39Z",
+      "side": 1,
+      "message": "This doesn\u0027t work (below as well). I\u0027d recommend just using \u003csecurity-dev@fuchsia.dev\u003e and markdown will automatically add the mailto link. You can also use [security-dev@fuchsia.dev](mailto:security-dev@fuchsia.dev) but that\u0027s redundant and less readable IMHO.",
+      "range": {
+        "startLine": 6,
+        "startChar": 36,
+        "endLine": 6,
+        "endChar": 70
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "298d0bed_b382c4f7",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T21:12:39Z",
+      "side": 1,
+      "message": "Use \u003c\u003e here too so markdown makes it a link. Check out go/marked to preview your markdown rendering.",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 62
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3b86866_9711a3b4",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T21:12:39Z",
+      "side": 1,
+      "message": "nit: Should be \u0027a\u0027",
+      "range": {
+        "startLine": 17,
+        "startChar": 53,
+        "endLine": 17,
+        "endChar": 55
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23202b0a_46ab344f",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T21:12:39Z",
+      "side": 1,
+      "message": "Broken here too.",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 34
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ff2fa95_72c85987",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T21:12:39Z",
+      "side": 1,
+      "message": "link?",
+      "range": {
+        "startLine": 19,
+        "startChar": 65,
+        "endLine": 19,
+        "endChar": 71
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
