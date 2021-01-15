@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70736753_ad22d2b6",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T01:07:33Z",
+      "side": 1,
+      "message": "style: please run this through mdformat!",
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f13424da_0feb101e",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T01:07:33Z",
+      "side": 1,
+      "message": "Just \"security team\" is fine, and the public \"security-dev@fuchsia.dev\" mailing list is fine for contact info.",
+      "range": {
+        "startLine": 4,
+        "startChar": 112,
+        "endLine": 4,
+        "endChar": 123
+      },
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3641cb4_ba51738e",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T01:07:33Z",
+      "side": 1,
+      "message": "Only internal folks can do this, include instructions for external folks too? Could be as simple as file a bug or send a note to security-dev@fuchsia.dev.",
+      "range": {
+        "startLine": 14,
+        "startChar": 41,
+        "endLine": 14,
+        "endChar": 78
+      },
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fbb3707_f7806260",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T01:07:33Z",
+      "side": 1,
+      "message": "This may be an overstatement. 😊 Could we just say \"see the readme\"?",
+      "range": {
+        "startLine": 26,
+        "startChar": 47,
+        "endLine": 26,
+        "endChar": 56
+      },
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "612aa451_e5845595",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 31808
+      },
+      "writtenOn": "2021-01-15T01:07:33Z",
+      "side": 1,
+      "message": "This makes it sound like we don\u0027t need to test it all, but any update should. Maybe remove this bit?",
+      "range": {
+        "startLine": 32,
+        "startChar": 59,
+        "endLine": 32,
+        "endChar": 108
+      },
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
