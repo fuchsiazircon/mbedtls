@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "67edd0e8_138a0113",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T19:13:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70736753_ad22d2b6",
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f13424da_0feb101e",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-01-15T01:07:33Z",
       "side": 1,
       "message": "Just \"security team\" is fine, and the public \"security-dev@fuchsia.dev\" mailing list is fine for contact info.",
+      "range": {
+        "startLine": 4,
+        "startChar": 112,
+        "endLine": 4,
+        "endChar": 123
+      },
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5460d660_7bb202c5",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T19:13:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f13424da_0feb101e",
       "range": {
         "startLine": 4,
         "startChar": 112,
@@ -64,6 +106,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "321f0bf1_bf7e4731",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T19:13:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3641cb4_ba51738e",
+      "range": {
+        "startLine": 14,
+        "startChar": 41,
+        "endLine": 14,
+        "endChar": 78
+      },
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7fbb3707_f7806260",
@@ -87,6 +153,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "29211fe3_bc5946a1",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T19:13:50Z",
+      "side": 1,
+      "message": "Copied from OpenThread\u0027s README for mbedtls 😄",
+      "parentUuid": "7fbb3707_f7806260",
+      "range": {
+        "startLine": 26,
+        "startChar": 47,
+        "endLine": 26,
+        "endChar": 56
+      },
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "612aa451_e5845595",
@@ -100,6 +190,30 @@
       "writtenOn": "2021-01-15T01:07:33Z",
       "side": 1,
       "message": "This makes it sound like we don\u0027t need to test it all, but any update should. Maybe remove this bit?",
+      "range": {
+        "startLine": 32,
+        "startChar": 59,
+        "endLine": 32,
+        "endChar": 108
+      },
+      "revId": "779329d9937ee0c75207765f6557e2e685ae5c8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8dc80d9f_866ad736",
+        "filename": "README.fuchsia",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T19:13:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "612aa451_e5845595",
       "range": {
         "startLine": 32,
         "startChar": 59,
