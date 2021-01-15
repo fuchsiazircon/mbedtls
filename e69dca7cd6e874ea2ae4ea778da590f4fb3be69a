@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e6d17f8_7ac7da75",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T22:33:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "442fee0f_240c8168",
+      "range": {
+        "startLine": 6,
+        "startChar": 36,
+        "endLine": 6,
+        "endChar": 70
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "298d0bed_b382c4f7",
@@ -64,6 +88,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a01a0c5e_d41de3b0",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T22:33:44Z",
+      "side": 1,
+      "message": "Thanks for the link, very useful!",
+      "parentUuid": "298d0bed_b382c4f7",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 62
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e3b86866_9711a3b4",
@@ -77,6 +125,30 @@
       "writtenOn": "2021-01-15T21:12:39Z",
       "side": 1,
       "message": "nit: Should be \u0027a\u0027",
+      "range": {
+        "startLine": 17,
+        "startChar": 53,
+        "endLine": 17,
+        "endChar": 55
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12592c37_427bbc3b",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T22:33:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3b86866_9711a3b4",
       "range": {
         "startLine": 17,
         "startChar": 53,
@@ -128,6 +200,54 @@
         "startChar": 65,
         "endLine": 19,
         "endChar": 71
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "978f9f61_6eb8fa30",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T22:33:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ff2fa95_72c85987",
+      "range": {
+        "startLine": 19,
+        "startChar": 65,
+        "endLine": 19,
+        "endChar": 71
+      },
+      "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b168781_a53837bb",
+        "filename": "README.fuchsia",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-15T22:33:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23202b0a_46ab344f",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 34
       },
       "revId": "e69dca7cd6e874ea2ae4ea778da590f4fb3be69a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
