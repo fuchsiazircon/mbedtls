@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "b4423467_e00fad00",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-16T04:01:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7f80610_8fd63fd2",
+      "revId": "1ae4aa9b2fa125ad6625ece5afb97768f4061059",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "a6a06d0b_0d995a73",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -48,6 +66,24 @@
       "writtenOn": "2021-01-16T00:05:32Z",
       "side": 1,
       "message": "can you #ifdef this section instead of commenting it out? that will make the intent clearer (this is platform-specific logic)",
+      "revId": "1ae4aa9b2fa125ad6625ece5afb97768f4061059",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c2c8768_8e8d450f",
+        "filename": "library/timing.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 47204
+      },
+      "writtenOn": "2021-01-16T04:01:44Z",
+      "side": 1,
+      "message": "Implemented this based on your recommendation. Thanks!",
+      "parentUuid": "d2e3aff2_362aa900",
       "revId": "1ae4aa9b2fa125ad6625ece5afb97768f4061059",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
