@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7f80610_8fd63fd2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 5030
+      },
+      "writtenOn": "2021-01-16T00:05:32Z",
+      "side": 1,
+      "message": "typo: \"falg\" -\u003e \"flag\"",
+      "revId": "1ae4aa9b2fa125ad6625ece5afb97768f4061059",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6a06d0b_0d995a73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5030
+      },
+      "writtenOn": "2021-01-16T00:05:32Z",
+      "side": 1,
+      "message": "Vaas - would you like someone involved with openthread in the loop for these reviews?\n\nThis looks good to me with a few minor nitpicks listed below",
+      "revId": "1ae4aa9b2fa125ad6625ece5afb97768f4061059",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2e3aff2_362aa900",
+        "filename": "library/timing.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 5030
+      },
+      "writtenOn": "2021-01-16T00:05:32Z",
+      "side": 1,
+      "message": "can you #ifdef this section instead of commenting it out? that will make the intent clearer (this is platform-specific logic)",
+      "revId": "1ae4aa9b2fa125ad6625ece5afb97768f4061059",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
