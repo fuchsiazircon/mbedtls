@@ -53,6 +53,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1215bb23_e991dca9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46564
+      },
+      "writtenOn": "2021-01-19T22:44:10Z",
+      "side": 1,
+      "message": "I tried the changes in net_sockets.c within openthread\u0027s mbedtls, and find that things are building. Other changes modify behavior rather than removing anything. I can look at those in more details when I\u0027m trying to integrate this mbedtls with Openthread.\n\nChanges LGTM.",
+      "parentUuid": "a6a06d0b_0d995a73",
+      "revId": "1ae4aa9b2fa125ad6625ece5afb97768f4061059",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d2e3aff2_362aa900",
